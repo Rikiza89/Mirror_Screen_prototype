@@ -1,0 +1,32 @@
+# ── 必須依存 ──────────────────────────────────────
+opencv-python
+mediapipe
+numpy
+
+# ── GISコア ───────────────────────────────────────
+rasterio
+fiona
+geopandas
+shapely
+pyproj
+
+# ── タイル計算・WMS/WFS ──────────────────────────
+mercantile
+owslib
+
+# ── ルーティング ──────────────────────────────────
+osmnx
+networkx
+
+# ── オプション: 音声ガイダンス ────────────────────
+pyttsx3
+
+# ── オプション: NetCDF ────────────────────────────
+netCDF4
+
+# ── オプション: PostGIS接続 ───────────────────────
+sqlalchemy
+psycopg2-binary
+
+# ── オプション: Excel/追加データ形式 ──────────────
+openpyxl

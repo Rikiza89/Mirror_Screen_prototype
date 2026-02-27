@@ -1,0 +1,1 @@
+"""GIS Map Viewer コアパッケージ"""
